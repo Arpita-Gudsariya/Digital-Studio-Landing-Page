@@ -7,8 +7,7 @@ The project focuses on creating a clean, visually appealing digital studio websi
 ## 🚀 Live Demo
 
 [View Live Website] 
-https://arpita-gudsariya.github.io/CODSOFT_TASK2_LandingPage/
-
+https://arpita-gudsariya.github.io/Digital-Studio-Landing-Page/
 ## 📌 Features
 
 - Responsive design for desktop and mobile
